@@ -4,5 +4,5 @@ const router = require('express').Router();
 router.use('/health', require('./health.routes'));
 router.use('/transcriptions', require('./transcription.routes'));
 router.use('/settings', require('./settings.routes'));
-
+router.use('/speech', require('./speech.routes'));
 module.exports = router;
