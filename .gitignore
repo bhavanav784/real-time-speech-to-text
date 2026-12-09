@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables
+.env
+.env.*
+
+# Model/cache files
+.cache/
+models/
+
+# Editor settings
+.vscode/
+
+# Old unused folder
+/speechflow-frontend/
+
+!.env.example
