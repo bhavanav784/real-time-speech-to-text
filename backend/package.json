@@ -1,0 +1,19 @@
+{
+  "name": "speechflow-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Express API for SpeechFlow – real-time multilingual speech-to-text",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=18.11"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
